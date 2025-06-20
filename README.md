@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @coheedjr
-- 👀 I’m interested in ... Java, C#, Python, C++, Data Science, AI/Machine Learning, Apps, Website development, Javascript
-- 🌱 I’m currently learning ... Java, Python, Data Science
-- 💞️ I’m looking to collaborate on ... Java and Python projects
+- 👀 I’m interested in ... Java, C#, Python, C++, GameDev, Data Science, AI/Machine Learning, Apps, Website development, Javascript
+- 🌱 I’m currently learning ... C++, Python, Data Science
+- 💞️ I’m looking to collaborate on ... C++ and Python projects
 - 📫 How to reach me ... message me here! 
 
 <!---
